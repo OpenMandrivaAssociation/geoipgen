@@ -1,7 +1,7 @@
 Summary:	Country-to-IPs generator. Geographic IP generator for IPv4 networks
 Name:		geoipgen
 Version:	0.4
-Release:	3
+Release:	4
 License:	BSD
 Group:		Networking/Other
 URL:		https://www.morningstarsecurity.com/research/geoipgen
